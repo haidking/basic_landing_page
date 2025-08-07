@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css?family=Roboto&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: roboto , sans-serif;
+    display: flex;    
+    flex-direction: column;
+}
+
+header {
+    display: flex;
+    color: white;
+    background-color: #1F2937;
+    justify-content: space-around;
+    align-items: center;
+    padding: 8px 0px;
+}
+
+
+.logo {
+    font-size: 24px;
+    color: #F9FAF8;
+    font-weight: bold;
+}
+
+.header-links {
+    display: flex;
+    gap: 16px;
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    font-size: 18px;
+    color: #E5E7EB;
+}
+
+.introduction {
+    background-color: #1F2937;
+    color: #F9FAF8;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 100px 0px;
+}
+
+.introduction-text {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 16px;
+}
+
+.introduction-heading {
+    font-size: 48px;
+    font-weight: 900;
+}
+
+.introduction-text p,
+.introduction-heading {
+    max-width: 300px;
+}
+
+.introduction-image {
+    border: 1px solid white;
+    width: 300px;
+}
+
+.introduction-text button {
+    padding: 8px 16px;
+    border-radius: 8px;
+    background-color: #3882f6;
+    color: white;
+}
+
+.card {
+    width: 200px;
+    height: 200px;  
+    border: 3px solid blue;
+    border-radius: 16px;
+}
+
+.information {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 100px 0px;
+    gap: 32px;
+}
+
+.information-heading {
+    font-size: 36px;
+    font-weight: 900;
+    color: #1F2937;
+}
+
+.cards-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 32px;
+}
