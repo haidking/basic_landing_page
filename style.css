@@ -7,26 +7,22 @@
 }
 
 body {
-    font-family: roboto , sans-serif;
-    display: flex;    
+    font-family: 'Times New Roman', Times, sans-serif;
+    display: flex;
     flex-direction: column;
 }
 
 header {
     display: flex;
-    color: white;
-    background-color: #1F2937;
     justify-content: space-around;
-    align-items: center;
-    padding: 8px 0px;
+    background-color: #1F2937;
 }
-
 
 .logo {
     font-size: 24px;
     color: #F9FAF8;
-    font-weight: bold;
 }
+
 
 .header-links {
     display: flex;
@@ -34,54 +30,54 @@ header {
     list-style-type: none;
 }
 
-a {
+
+a, p {
+    color: #E5E7EB;
     text-decoration: none;
     font-size: 18px;
-    color: #E5E7EB;
+}
+
+.hero {
+    display: flex;
+    flex-direction: column;
+    background-color: #1F2937;
 }
 
 .introduction {
-    background-color: #1F2937;
-    color: #F9FAF8;
     display: flex;
     justify-content: space-around;
-    flex-wrap: wrap;
-    padding: 100px 0px;
+    padding: 100px 250px;
+    gap: 32px;
 }
 
 .introduction-text {
+    color: #F9FAF8;
     display: flex;
     flex-direction: column;
     align-items: start;
-    gap: 16px;
+    gap: 8px;
+    flex-shrink: 1;
 }
 
 .introduction-heading {
     font-size: 48px;
+    color: #F9FAF8;
     font-weight: 900;
-}
-
-.introduction-text p,
-.introduction-heading {
     max-width: 300px;
 }
 
-.introduction-image {
-    border: 1px solid white;
-    width: 300px;
+.introduction img {
+    width: 500px;
+    height: auto;
+    flex-shrink: 0;
+    border: 1px solid #F9FAF8;
 }
 
 .introduction-text button {
+    background-color: #3882F6;
+    color: #F9FAF8;
     padding: 8px 16px;
-    border-radius: 8px;
-    background-color: #3882f6;
-    color: white;
-}
-
-.card {
-    width: 200px;
-    height: 200px;  
-    border: 3px solid blue;
+    border: 1px solid #F9FAF8;
     border-radius: 16px;
 }
 
@@ -89,18 +85,102 @@ a {
     display: flex;
     flex-direction: column;
     align-items: center;
-    padding: 100px 0px;
-    gap: 32px;
+    background-color: #F9FAF8;
+    gap: 16px;
+    padding: 32px 100px 100px;
 }
 
 .information-heading {
-    font-size: 36px;
-    font-weight: 900;
+    font-size: 38px;
     color: #1F2937;
+    font-weight: 900;
+}
+
+.card {
+    width: 300px;
+    height: 200px;
+    border-radius: 16px;
+    overflow: hidden;
 }
 
 .cards-container {
     display: flex;
+    gap: 16px;
     flex-wrap: wrap;
-    gap: 32px;
+}
+
+.cards-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.quote {
+    background-color: #E5E7EB;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding: 150px 100px;
+}
+
+.quote p {
+    font-size: 36px;
+    color: #1F2937;
+    font-style: italic;
+    max-width: 75%;
+}
+
+.quotee {
+    margin-left: auto;
+    margin-right: 100px;
+    font-size: 18px;
+    font-weight: 900;
+}
+
+.sign-up {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 150px 50px;
+    color: #F9FAF8;
+    background-color: #F9FAF8;
+}
+
+.sign-up-card {
+    background-color: #3882F6;
+    padding: 64px 200px;
+    border-radius: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 200px;
+}
+
+.sign-up-card-text {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.sign-up-card-heading {
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.sign-up-card-button {
+    border: 1px solid #F9FAF8;
+    border-radius: 8px;
+    padding: 8px 16px;
+    color: #F9FAF8;
+    background-color: #3882F6;
+}
+
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+    background-color: #1F2937;
+    color: #F9FAF8;
 }
